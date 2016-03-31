@@ -13,7 +13,7 @@ João Guilherme|13/0011126
 
 
 
-# Documento de Estilo - Pesquini 2.0
+# Documento de Estilo - Pesquini
 
 ## Sumário
 1. [Introdução](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#1-introdução)
@@ -32,17 +32,16 @@ João Guilherme|13/0011126
 14. [Estilo do SASS/CSS](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#14-estilo-do-sasscss)
 
 ## 1. Introdução
-Em um projeto de software, independente de sua magnitude, é ideal que ele seja construído da melhor maneira possível. Dentre as diversas coisas 
-que afetam esta construção, está abrigado a qualidade do código. A qualidade do código tange vários aspectos, que vão desde o estilo do código (foco desse documento),
+Em um projeto de software, independente de sua magnitude, é ideal que ele seja construído da melhor maneira possível. Dentre as diversas coisas que afetam esta construção, está abrigado a qualidade do código. A qualidade do código tange vários aspectos, que vão desde o estilo do código (foco desse documento),
 quanto em boas técnicas de programação, otimizações, dentre outras coisas.
 
-Desse modo, este documento tem como objetivo trazer o padrão de estilo de código que deve ser seguido no **Sioha**. Ao todos os desenvolvedores seguirem o mesmo padrão,
+Desse modo, este documento tem como objetivo trazer o padrão de estilo de código que deve ser seguido no **Pesquini**. Ao todos os desenvolvedores seguirem o mesmo padrão,
 a leitura e visuabilidade do código fica mais uniforme, melhorando assim a experiência do programador.
 
 ## 2. Inspirações para os padrões
-As escolhas feitas para o estilo do código evidentemente não foram criadas do zero. Foram inspiradas por diversas fontes. Dentre estas fontes, estão:
-O estilo utilizando pela comunidade Ruby em si (pode ser comparado com as respostas relativas no Stack Overflow), com o livro [Rails Tutorial](https://www.railstutorial.org/book), escrito por Michael Hartl,
-o livro (Ruby Metaprogramming)[https://pragprog.com/book/ppmetr2/metaprogramming-ruby-2], o software (Noosfero)[https://github.com/noosfero/noosfero], dentre outros.
+As escolhas contidas neste documento vieram de diversas fontes, sendo as principais:
+* Estilo utilizado pela comunidade Ruby em si (pode ser comparado com as respostas relativas no Stack Overflow), com o livro [Rails Tutorial](https://www.railstutorial.org/book), escrito por Michael Hartl
+* Livro (Ruby Metaprogramming)[https://pragprog.com/book/ppmetr2/metaprogramming-ruby-2], o software (Noosfero)[https://github.com/noosfero/noosfero].
 
 ## 3. Indentação e padrões de texto
 Estes itens são completamente configurados em qualquer editor de texto/IDE decentes. Os padrões utilizados são os mesmos utilizados pela comunidade Ruby,
