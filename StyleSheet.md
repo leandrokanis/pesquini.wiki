@@ -3,7 +3,7 @@
 ### Professor: Maurício Serrano
 ### Alunos: 
 
-Data|Versão|
+Alunos|Matricula|
 -----|------|
 Leandro Alves|10/0110304
 Gustavo Araujo|11/0061250
