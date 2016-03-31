@@ -2,15 +2,17 @@
 ### Disciplina: Técnicas de Programação Turma: A - 1/2016
 ### Professor: Maurício Serrano
 ### Alunos: 
-#### Leandro Alves - 10/0110304
-#### Gustavo Araujo - 11/0061250
-#### Guilherme Santana - 14/0142193
-#### João Guilherme - 13/0011126
+
+|------|-------|
+ Leandro Alves | 10/0110304
+ Gustavo Araujo | 11/0061250
+ Guilherme Santana | 14/0142193
+João Guilherme | 13/0011126
 
 
 
 
-# Documento de Estilo - Sioha
+# Documento de Estilo - Pesquini 2.0
 
 ## Sumário
 1. [Introdução](https://github.com/leandrokanis/pesquini/wiki/StyleSheet.md#1-introdução)
