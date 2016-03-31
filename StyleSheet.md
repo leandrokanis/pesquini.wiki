@@ -3,7 +3,7 @@
 ### Professor: Maurício Serrano
 ### Alunos: 
 
-|------|-------|
+------|------
  Leandro Alves | 10/0110304
  Gustavo Araujo | 11/0061250
  Guilherme Santana | 14/0142193
