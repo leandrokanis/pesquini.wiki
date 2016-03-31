@@ -109,7 +109,7 @@ ressaltados no livro (Eloquent Ruby)[http://www.amazon.com/Eloquent-Ruby-Addison
 + Deve haver sempre o nome da faculdade.
 
 Exemplo:
-![Exemplo de Cabeçalho](http://imageshack.com/a/img924/3808/0kXJNB.png)
+![Exemplo de Cabeçalho](https://imagizer.imageshack.us/v2/786x170q90/r/924/0kXJNB.png)
 
 ## 16. Estilo dos comentários
 + Os comentários devem sempre começar com letra minúscula.
